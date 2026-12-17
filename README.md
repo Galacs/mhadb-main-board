@@ -19,12 +19,14 @@ ESP32-S3 Mhadb line follower main pcb with can interfaces and integrated BMS and
 
 ## Top preview
 
-<img width="924" height="914" alt="image" src="https://github.com/user-attachments/assets/868231b5-7340-4c38-84fe-cc734a402831" />
+![Board top preview](docs/preview_top.png)
 
 ## Preview 3d render
 
-<img width="1040" height="885" alt="image" src="https://github.com/user-attachments/assets/613696af-3e20-48df-823e-b92137ff58f9" />
+![Board 3D preview](docs/preview_iso.png)
+
+![Board bottom preview](docs/preview_bottom.png)
 
 ## Pictures
 
-<img width="635" height="616" alt="image" src="https://github.com/user-attachments/assets/86fa1505-ceef-4e23-a88e-3b940427e17c" />
+![Board picture](docs/picture_1.png)

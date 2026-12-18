@@ -1,5 +1,7 @@
 # MHADB Main board
 
+*2026-01-10 - 2026-01-21*
+
 ESP32-S3 Mhadb line follower main pcb with can interfaces and integrated BMS and 5b buck converter
 
 ## IC List
@@ -13,9 +15,9 @@ ESP32-S3 Mhadb line follower main pcb with can interfaces and integrated BMS and
 
 ## Related repositories
 
-- [Galacs/mhadb-2208-bldc-drv](https://github.com/Galacs/mhadb-2208-bldc-drv)
-- [Galacs/mhadb-line-sensor](https://github.com/Galacs/mhadb-line-sensor)
-- [Galacs/mhadb-firmware](https://github.com/Galacs/mhadb-firmware)
+- [Galacs/mhadb-2208-bldc-drv](https://github.com/Galacs/mhadb-2208-bldc-drv) (MHADB board)
+- [Galacs/mhadb-line-sensor](https://github.com/Galacs/mhadb-line-sensor) (MHADB board)
+- [Galacs/mhadb-firmware](https://github.com/Galacs/mhadb-firmware) (MHADB firmware)
 
 ## Top preview
 
